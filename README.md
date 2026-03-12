@@ -1,0 +1,2 @@
+# GhidraCLI
+CLI for Ghidra
