@@ -1,2 +1,2 @@
-# GhidraCLI
+# ghidra-cli
 CLI for Ghidra
